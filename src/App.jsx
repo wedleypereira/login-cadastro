@@ -7,7 +7,7 @@ import {
   FieldLabel,
 } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
-import { Button } from "./components/ui/button";
+import { Button } from "@/components/ui/button";
 //import { useState } from "react";
 import "./App.css";
 
@@ -22,11 +22,11 @@ function App() {
   }
 
   return (
-    <div className="w-100 max-[400px]:w-80 mx-auto mt-40 flex flex-col gap-2">
+    <div className="w-100 px-4 mx-auto mt-20 flex flex-col gap-4">
       <h1 className="w-full text-2xl font-black text-center text-cyan-400">
         LOGIN
       </h1>
-      <div className="w-full border border-foreground bg-background rounded-md p-4 space-y-2 text-center">
+      <div className="w-full border border-foreground bg-gray-900 rounded-md p-4 flex flex-col items-center gap-2">
         <FieldSet className="w-full max-w-xs">
           <FieldGroup>
             <Field>

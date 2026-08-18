@@ -1,4 +1,4 @@
-import * as React from "react";
+// import * as React from "react";
 import {
   Select,
   SelectContent,
@@ -17,7 +17,7 @@ const items = [
 
 export function SelectGender() {
   return (
-    <Select items={items}>
+    <Select id="input-gender" items={items}>
       <SelectTrigger className="w-full rounded-md">
         <SelectValue />
       </SelectTrigger>

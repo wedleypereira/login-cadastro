@@ -80,7 +80,7 @@ export default function Register() {
 
                 <Field className="-space-y-1">
                   <FieldLabel htmlFor="input-gender">Gênero</FieldLabel>
-                  <SelectGender id="input-gender" />
+                  <SelectGender />
                 </Field>
               </FieldGroup>
             </FieldSet>
